@@ -1,0 +1,362 @@
+{
+  "folds": {
+    "learned": {
+      "fold_0": {
+        "dice": 0.749455386767248,
+        "iou": 0.6635476651872815,
+        "hd95": 26.954103084095127,
+        "accuracy": 0.9102564102564102,
+        "f1_macro": 0.8983590757703591,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.6015019416809082,
+          "ffb.ffb_modules.1.fusion_weight": 0.6159479022026062,
+          "ffb.ffb_modules.2.fusion_weight": 0.6195129156112671,
+          "ffb.ffb_modules.3.fusion_weight": 0.6133832931518555
+        }
+      },
+      "fold_1": {
+        "dice": 0.7695473711578255,
+        "iou": 0.6792487444158227,
+        "hd95": 21.541782662635416,
+        "accuracy": 0.8974358974358975,
+        "f1_macro": 0.8897533758135241,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.6009619832038879,
+          "ffb.ffb_modules.1.fusion_weight": 0.6156136989593506,
+          "ffb.ffb_modules.2.fusion_weight": 0.6235800981521606,
+          "ffb.ffb_modules.3.fusion_weight": 0.6134961843490601
+        }
+      },
+      "fold_2": {
+        "dice": 0.7835618755345288,
+        "iou": 0.7041924086429359,
+        "hd95": 16.44922842198928,
+        "accuracy": 0.8782051282051282,
+        "f1_macro": 0.8712248385584441,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.5938344597816467,
+          "ffb.ffb_modules.1.fusion_weight": 0.6107211112976074,
+          "ffb.ffb_modules.2.fusion_weight": 0.6262252330780029,
+          "ffb.ffb_modules.3.fusion_weight": 0.6220800876617432
+        }
+      },
+      "fold_3": {
+        "dice": 0.785826666826009,
+        "iou": 0.7045571122754145,
+        "hd95": 19.357716737815196,
+        "accuracy": 0.8589743589743589,
+        "f1_macro": 0.8327281529895908,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.6066468954086304,
+          "ffb.ffb_modules.1.fusion_weight": 0.615871250629425,
+          "ffb.ffb_modules.2.fusion_weight": 0.6192082762718201,
+          "ffb.ffb_modules.3.fusion_weight": 0.6178608536720276
+        }
+      },
+      "fold_4": {
+        "dice": 0.7684358825402074,
+        "iou": 0.6864308293923771,
+        "hd95": 21.52982376554493,
+        "accuracy": 0.8589743589743589,
+        "f1_macro": 0.8492128868003056,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.5895659327507019,
+          "ffb.ffb_modules.1.fusion_weight": 0.6114776134490967,
+          "ffb.ffb_modules.2.fusion_weight": 0.6220554709434509,
+          "ffb.ffb_modules.3.fusion_weight": 0.6246583461761475
+        }
+      }
+    },
+    "alpha=0.5": {
+      "fold_0": {
+        "dice": 0.7432214893961482,
+        "iou": 0.656621357054607,
+        "hd95": 27.89706440524202,
+        "accuracy": 0.9166666666666666,
+        "f1_macro": 0.9028423772609818,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.6015019416809082,
+          "ffb.ffb_modules.1.fusion_weight": 0.6159479022026062,
+          "ffb.ffb_modules.2.fusion_weight": 0.6195129156112671,
+          "ffb.ffb_modules.3.fusion_weight": 0.6133832931518555
+        }
+      },
+      "fold_1": {
+        "dice": 0.7611453991691481,
+        "iou": 0.6726630474253344,
+        "hd95": 22.50755506024099,
+        "accuracy": 0.8846153846153846,
+        "f1_macro": 0.868199320919128,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.6009619832038879,
+          "ffb.ffb_modules.1.fusion_weight": 0.6156136989593506,
+          "ffb.ffb_modules.2.fusion_weight": 0.6235800981521606,
+          "ffb.ffb_modules.3.fusion_weight": 0.6134961843490601
+        }
+      },
+      "fold_2": {
+        "dice": 0.7825487858664302,
+        "iou": 0.7038270208016845,
+        "hd95": 16.390725457143404,
+        "accuracy": 0.8910256410256411,
+        "f1_macro": 0.8843479372383599,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.5938344597816467,
+          "ffb.ffb_modules.1.fusion_weight": 0.6107211112976074,
+          "ffb.ffb_modules.2.fusion_weight": 0.6262252330780029,
+          "ffb.ffb_modules.3.fusion_weight": 0.6220800876617432
+        }
+      },
+      "fold_3": {
+        "dice": 0.7842378131835092,
+        "iou": 0.7029720118104841,
+        "hd95": 19.99269226441714,
+        "accuracy": 0.8653846153846154,
+        "f1_macro": 0.8384921582676537,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.6066468954086304,
+          "ffb.ffb_modules.1.fusion_weight": 0.615871250629425,
+          "ffb.ffb_modules.2.fusion_weight": 0.6192082762718201,
+          "ffb.ffb_modules.3.fusion_weight": 0.6178608536720276
+        }
+      },
+      "fold_4": {
+        "dice": 0.7666720305975702,
+        "iou": 0.6849010094486665,
+        "hd95": 22.791990187171468,
+        "accuracy": 0.8653846153846154,
+        "f1_macro": 0.8536174608704008,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.5895659327507019,
+          "ffb.ffb_modules.1.fusion_weight": 0.6114776134490967,
+          "ffb.ffb_modules.2.fusion_weight": 0.6220554709434509,
+          "ffb.ffb_modules.3.fusion_weight": 0.6246583461761475
+        }
+      }
+    },
+    "alpha=0.0": {
+      "fold_0": {
+        "dice": 0.6215865073289002,
+        "iou": 0.5166792919274052,
+        "hd95": 31.621725587821956,
+        "accuracy": 0.8846153846153846,
+        "f1_macro": 0.8645398217766639,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.6015019416809082,
+          "ffb.ffb_modules.1.fusion_weight": 0.6159479022026062,
+          "ffb.ffb_modules.2.fusion_weight": 0.6195129156112671,
+          "ffb.ffb_modules.3.fusion_weight": 0.6133832931518555
+        }
+      },
+      "fold_1": {
+        "dice": 0.5629702804935959,
+        "iou": 0.46421055841612097,
+        "hd95": 37.232466190070404,
+        "accuracy": 0.7884615384615384,
+        "f1_macro": 0.7463926596279538,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.6009619832038879,
+          "ffb.ffb_modules.1.fusion_weight": 0.6156136989593506,
+          "ffb.ffb_modules.2.fusion_weight": 0.6235800981521606,
+          "ffb.ffb_modules.3.fusion_weight": 0.6134961843490601
+        }
+      },
+      "fold_2": {
+        "dice": 0.6654673179625211,
+        "iou": 0.5711526371405705,
+        "hd95": 30.482397609293454,
+        "accuracy": 0.8333333333333334,
+        "f1_macro": 0.8251031278785694,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.5938344597816467,
+          "ffb.ffb_modules.1.fusion_weight": 0.6107211112976074,
+          "ffb.ffb_modules.2.fusion_weight": 0.6262252330780029,
+          "ffb.ffb_modules.3.fusion_weight": 0.6220800876617432
+        }
+      },
+      "fold_3": {
+        "dice": 0.6764742731311024,
+        "iou": 0.5739525997240225,
+        "hd95": 27.451963657828472,
+        "accuracy": 0.7884615384615384,
+        "f1_macro": 0.7517619393164608,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.6066468954086304,
+          "ffb.ffb_modules.1.fusion_weight": 0.615871250629425,
+          "ffb.ffb_modules.2.fusion_weight": 0.6192082762718201,
+          "ffb.ffb_modules.3.fusion_weight": 0.6178608536720276
+        }
+      },
+      "fold_4": {
+        "dice": 0.5981630932521173,
+        "iou": 0.5009495497795071,
+        "hd95": 32.06244706958359,
+        "accuracy": 0.7371794871794872,
+        "f1_macro": 0.6968038227836822,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.5895659327507019,
+          "ffb.ffb_modules.1.fusion_weight": 0.6114776134490967,
+          "ffb.ffb_modules.2.fusion_weight": 0.6220554709434509,
+          "ffb.ffb_modules.3.fusion_weight": 0.6246583461761475
+        }
+      }
+    },
+    "alpha=1.0": {
+      "fold_0": {
+        "dice": 0.7254184937302472,
+        "iou": 0.634306335470542,
+        "hd95": 33.06205128933899,
+        "accuracy": 0.8653846153846154,
+        "f1_macro": 0.8591834706838263,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.6015019416809082,
+          "ffb.ffb_modules.1.fusion_weight": 0.6159479022026062,
+          "ffb.ffb_modules.2.fusion_weight": 0.6195129156112671,
+          "ffb.ffb_modules.3.fusion_weight": 0.6133832931518555
+        }
+      },
+      "fold_1": {
+        "dice": 0.7405503425548491,
+        "iou": 0.6469820972357209,
+        "hd95": 23.790802601075708,
+        "accuracy": 0.8205128205128205,
+        "f1_macro": 0.8283453732370142,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.6009619832038879,
+          "ffb.ffb_modules.1.fusion_weight": 0.6156136989593506,
+          "ffb.ffb_modules.2.fusion_weight": 0.6235800981521606,
+          "ffb.ffb_modules.3.fusion_weight": 0.6134961843490601
+        }
+      },
+      "fold_2": {
+        "dice": 0.7496553169604724,
+        "iou": 0.6590237273168623,
+        "hd95": 18.943888710731073,
+        "accuracy": 0.8461538461538461,
+        "f1_macro": 0.8399143565472166,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.5938344597816467,
+          "ffb.ffb_modules.1.fusion_weight": 0.6107211112976074,
+          "ffb.ffb_modules.2.fusion_weight": 0.6262252330780029,
+          "ffb.ffb_modules.3.fusion_weight": 0.6220800876617432
+        }
+      },
+      "fold_3": {
+        "dice": 0.7681058842336302,
+        "iou": 0.6757462907354234,
+        "hd95": 25.166852722094948,
+        "accuracy": 0.7948717948717948,
+        "f1_macro": 0.7611870255348516,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.6066468954086304,
+          "ffb.ffb_modules.1.fusion_weight": 0.615871250629425,
+          "ffb.ffb_modules.2.fusion_weight": 0.6192082762718201,
+          "ffb.ffb_modules.3.fusion_weight": 0.6178608536720276
+        }
+      },
+      "fold_4": {
+        "dice": 0.7640540457891035,
+        "iou": 0.676377537440148,
+        "hd95": 23.446510969622814,
+        "accuracy": 0.8461538461538461,
+        "f1_macro": 0.8404376973923661,
+        "learned_alpha": {
+          "ffb.ffb_modules.0.fusion_weight": 0.5895659327507019,
+          "ffb.ffb_modules.1.fusion_weight": 0.6114776134490967,
+          "ffb.ffb_modules.2.fusion_weight": 0.6220554709434509,
+          "ffb.ffb_modules.3.fusion_weight": 0.6246583461761475
+        }
+      }
+    }
+  },
+  "summary": {
+    "learned": {
+      "dice": {
+        "mean": 0.7713654365651637,
+        "std": 0.013037010661561028
+      },
+      "iou": {
+        "mean": 0.6875953519827663,
+        "std": 0.015572262603488023
+      },
+      "hd95": {
+        "mean": 21.16653093441599,
+        "std": 3.443647447692486
+      },
+      "accuracy": {
+        "mean": 0.8807692307692309,
+        "std": 0.020512820512820537
+      },
+      "f1_macro": {
+        "mean": 0.8682556659864448,
+        "std": 0.024503119854677975
+      }
+    },
+    "alpha=0.5": {
+      "dice": {
+        "mean": 0.7675651036425611,
+        "std": 0.015080528611361846
+      },
+      "iou": {
+        "mean": 0.6841968893081554,
+        "std": 0.018065340075666257
+      },
+      "hd95": {
+        "mean": 21.916005474843004,
+        "std": 3.771424108649481
+      },
+      "accuracy": {
+        "mean": 0.8846153846153847,
+        "std": 0.019015893556655523
+      },
+      "f1_macro": {
+        "mean": 0.8694998509113049,
+        "std": 0.022572587028117454
+      }
+    },
+    "alpha=0.0": {
+      "dice": {
+        "mean": 0.6249322944336473,
+        "std": 0.042111136995550046
+      },
+      "iou": {
+        "mean": 0.5253889273975253,
+        "std": 0.04211574802584989
+      },
+      "hd95": {
+        "mean": 31.77020002291958,
+        "std": 3.1701547292300574
+      },
+      "accuracy": {
+        "mean": 0.8064102564102564,
+        "std": 0.0495542258720197
+      },
+      "f1_macro": {
+        "mean": 0.776920274276666,
+        "std": 0.059970485005983766
+      }
+    },
+    "alpha=1.0": {
+      "dice": {
+        "mean": 0.7495568166536605,
+        "std": 0.015607834393341078
+      },
+      "iou": {
+        "mean": 0.6584871976397393,
+        "std": 0.0163420307630739
+      },
+      "hd95": {
+        "mean": 24.882021258572706,
+        "std": 4.59362354510548
+      },
+      "accuracy": {
+        "mean": 0.8346153846153845,
+        "std": 0.024459979523511453
+      },
+      "f1_macro": {
+        "mean": 0.825813584679055,
+        "std": 0.03379126464642134
+      }
+    }
+  }
+}

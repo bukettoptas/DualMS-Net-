@@ -1,0 +1,1946 @@
+{
+  "dataset": "BUS-UCLM",
+  "n_images": 683,
+  "models": {
+    "DualMS-Net pretrained": {
+      "folds": {
+        "fold_0": {
+          "classification": {
+            "n_images": 683,
+            "accuracy": 0.6603221083455344,
+            "precision_macro": 0.5819903155060474,
+            "recall_macro": 0.6050347936612441,
+            "f1_macro": 0.589121639384205,
+            "specificity_macro": 0.8045313138608526,
+            "precision_per_class": [
+              0.7829457364341085,
+              0.6058823529411764,
+              0.35714285714285715
+            ],
+            "recall_per_class": [
+              0.7231503579952268,
+              0.5919540229885057,
+              0.5
+            ],
+            "f1_per_class": [
+              0.7518610421836228,
+              0.5988372093023255,
+              0.41666666666666663
+            ],
+            "specificity_per_class": [
+              0.6818181818181818,
+              0.8683693516699411,
+              0.863406408094435
+            ],
+            "confusion_matrix": [
+              [
+                303,
+                56,
+                60
+              ],
+              [
+                50,
+                103,
+                21
+              ],
+              [
+                34,
+                11,
+                45
+              ]
+            ],
+            "class_names": [
+              "Normal",
+              "Benign",
+              "Malignant"
+            ]
+          },
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.5950097860376009,
+            "dice_std_over_images": 0.33483191770293064,
+            "iou_mean": 0.4975316278437976,
+            "hd95_mean_px": 42.36270458798639,
+            "hd95_median_px": 23.853720883753127,
+            "assd_mean_px": 23.046331921907466,
+            "n_images_with_empty_prediction": 9,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 352,
+            "false_positive_image_rate": 0.8400954653937948,
+            "mean_fp_pixels": 3484.5704057279236,
+            "mean_fp_area_fraction": 0.06944695483354439
+          }
+        },
+        "fold_1": {
+          "classification": {
+            "n_images": 683,
+            "accuracy": 0.7144948755490483,
+            "precision_macro": 0.6688281297301429,
+            "recall_macro": 0.625918305763586,
+            "f1_macro": 0.6129910511941069,
+            "specificity_macro": 0.8302460760227701,
+            "precision_per_class": [
+              0.8116591928251121,
+              0.8372093023255814,
+              0.3576158940397351
+            ],
+            "recall_per_class": [
+              0.863961813842482,
+              0.41379310344827586,
+              0.6
+            ],
+            "f1_per_class": [
+              0.8369942196531793,
+              0.5538461538461538,
+              0.44813278008298757
+            ],
+            "specificity_per_class": [
+              0.6818181818181818,
+              0.9724950884086444,
+              0.836424957841484
+            ],
+            "confusion_matrix": [
+              [
+                362,
+                11,
+                46
+              ],
+              [
+                51,
+                72,
+                51
+              ],
+              [
+                33,
+                3,
+                54
+              ]
+            ],
+            "class_names": [
+              "Normal",
+              "Benign",
+              "Malignant"
+            ]
+          },
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.5410141497328683,
+            "dice_std_over_images": 0.36401312950756654,
+            "iou_mean": 0.45117675455017525,
+            "hd95_mean_px": 28.254041271642414,
+            "hd95_median_px": 19.088559772851234,
+            "assd_mean_px": 12.469715651768967,
+            "n_images_with_empty_prediction": 56,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 106,
+            "false_positive_image_rate": 0.2529832935560859,
+            "mean_fp_pixels": 910.1933174224343,
+            "mean_fp_area_fraction": 0.01814001350092543
+          }
+        },
+        "fold_2": {
+          "classification": {
+            "n_images": 683,
+            "accuracy": 0.6486090775988287,
+            "precision_macro": 0.571160824261793,
+            "recall_macro": 0.5982607741475324,
+            "f1_macro": 0.5755978483775722,
+            "specificity_macro": 0.8124451318513843,
+            "precision_per_class": [
+              0.8264705882352941,
+              0.5080645161290323,
+              0.37894736842105264
+            ],
+            "recall_per_class": [
+              0.6706443914081146,
+              0.7241379310344828,
+              0.4
+            ],
+            "f1_per_class": [
+              0.7404479578392622,
+              0.5971563981042654,
+              0.3891891891891892
+            ],
+            "specificity_per_class": [
+              0.7765151515151515,
+              0.7603143418467584,
+              0.9005059021922428
+            ],
+            "confusion_matrix": [
+              [
+                281,
+                95,
+                43
+              ],
+              [
+                32,
+                126,
+                16
+              ],
+              [
+                27,
+                27,
+                36
+              ]
+            ],
+            "class_names": [
+              "Normal",
+              "Benign",
+              "Malignant"
+            ]
+          },
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.5319403631750529,
+            "dice_std_over_images": 0.3854347202132673,
+            "iou_mean": 0.4543681751039138,
+            "hd95_mean_px": 32.40650106003406,
+            "hd95_median_px": 15.299803090740777,
+            "assd_mean_px": 16.169634939602805,
+            "n_images_with_empty_prediction": 42,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 147,
+            "false_positive_image_rate": 0.35083532219570407,
+            "mean_fp_pixels": 1294.0715990453461,
+            "mean_fp_area_fraction": 0.02579064889679022
+          }
+        },
+        "fold_3": {
+          "classification": {
+            "n_images": 683,
+            "accuracy": 0.6881405563689604,
+            "precision_macro": 0.5933766975774167,
+            "recall_macro": 0.5801037561304206,
+            "f1_macro": 0.5850459673438569,
+            "specificity_macro": 0.8058585738111441,
+            "precision_per_class": [
+              0.7711670480549199,
+              0.6824324324324325,
+              0.32653061224489793
+            ],
+            "recall_per_class": [
+              0.8042959427207638,
+              0.5804597701149425,
+              0.35555555555555557
+            ],
+            "f1_per_class": [
+              0.7873831775700934,
+              0.6273291925465838,
+              0.3404255319148936
+            ],
+            "specificity_per_class": [
+              0.6212121212121212,
+              0.9076620825147348,
+              0.8887015177065767
+            ],
+            "confusion_matrix": [
+              [
+                337,
+                35,
+                47
+              ],
+              [
+                54,
+                101,
+                19
+              ],
+              [
+                46,
+                12,
+                32
+              ]
+            ],
+            "class_names": [
+              "Normal",
+              "Benign",
+              "Malignant"
+            ]
+          },
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.49118843507612175,
+            "dice_std_over_images": 0.3879537550939068,
+            "iou_mean": 0.41581789208566045,
+            "hd95_mean_px": 36.880328703282295,
+            "hd95_median_px": 21.648227880117794,
+            "assd_mean_px": 18.426046755906597,
+            "n_images_with_empty_prediction": 57,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 186,
+            "false_positive_image_rate": 0.4439140811455847,
+            "mean_fp_pixels": 2557.1288782816227,
+            "mean_fp_area_fraction": 0.050963187146875456
+          }
+        },
+        "fold_4": {
+          "classification": {
+            "n_images": 683,
+            "accuracy": 0.6998535871156661,
+            "precision_macro": 0.6182764068202865,
+            "recall_macro": 0.6215815189726802,
+            "f1_macro": 0.6158438569922818,
+            "specificity_macro": 0.8199771296053395,
+            "precision_per_class": [
+              0.7962085308056872,
+              0.6620689655172414,
+              0.39655172413793105
+            ],
+            "recall_per_class": [
+              0.801909307875895,
+              0.5517241379310345,
+              0.5111111111111111
+            ],
+            "f1_per_class": [
+              0.7990487514863258,
+              0.6018808777429467,
+              0.44660194174757284
+            ],
+            "specificity_per_class": [
+              0.6742424242424242,
+              0.9037328094302554,
+              0.8819561551433389
+            ],
+            "confusion_matrix": [
+              [
+                336,
+                39,
+                44
+              ],
+              [
+                52,
+                96,
+                26
+              ],
+              [
+                34,
+                10,
+                46
+              ]
+            ],
+            "class_names": [
+              "Normal",
+              "Benign",
+              "Malignant"
+            ]
+          },
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.5594204050972572,
+            "dice_std_over_images": 0.3837846866847972,
+            "iou_mean": 0.4816094831504522,
+            "hd95_mean_px": 28.236068257333255,
+            "hd95_median_px": 11.687261005463803,
+            "assd_mean_px": 14.15570965298504,
+            "n_images_with_empty_prediction": 42,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 154,
+            "false_positive_image_rate": 0.36754176610978523,
+            "mean_fp_pixels": 1108.1026252983293,
+            "mean_fp_area_fraction": 0.022084315714651012
+          }
+        }
+      },
+      "summary": {
+        "accuracy": {
+          "mean": 0.6822840409956076,
+          "std": 0.02448205559716367,
+          "per_fold": [
+            0.6603221083455344,
+            0.7144948755490483,
+            0.6486090775988287,
+            0.6881405563689604,
+            0.6998535871156661
+          ]
+        },
+        "f1_macro": {
+          "mean": 0.5957200726584047,
+          "std": 0.015909953811657225,
+          "per_fold": [
+            0.589121639384205,
+            0.6129910511941069,
+            0.5755978483775722,
+            0.5850459673438569,
+            0.6158438569922818
+          ]
+        },
+        "precision_macro": {
+          "mean": 0.6067264747791373,
+          "std": 0.034770752368765465,
+          "per_fold": [
+            0.5819903155060474,
+            0.6688281297301429,
+            0.571160824261793,
+            0.5933766975774167,
+            0.6182764068202865
+          ]
+        },
+        "recall_macro": {
+          "mean": 0.6061798297350928,
+          "std": 0.016557799557575165,
+          "per_fold": [
+            0.6050347936612441,
+            0.625918305763586,
+            0.5982607741475324,
+            0.5801037561304206,
+            0.6215815189726802
+          ]
+        },
+        "specificity_macro": {
+          "mean": 0.8146116450302981,
+          "std": 0.009551407946382142,
+          "per_fold": [
+            0.8045313138608526,
+            0.8302460760227701,
+            0.8124451318513843,
+            0.8058585738111441,
+            0.8199771296053395
+          ]
+        },
+        "recall_per_class": [
+          {
+            "mean": 0.7727923627684964,
+            "std": 0.06789797867724595,
+            "per_fold": [
+              0.7231503579952268,
+              0.863961813842482,
+              0.6706443914081146,
+              0.8042959427207638,
+              0.801909307875895
+            ]
+          },
+          {
+            "mean": 0.5724137931034484,
+            "std": 0.0990508529784392,
+            "per_fold": [
+              0.5919540229885057,
+              0.41379310344827586,
+              0.7241379310344828,
+              0.5804597701149425,
+              0.5517241379310345
+            ]
+          },
+          {
+            "mean": 0.47333333333333333,
+            "std": 0.08652409926191902,
+            "per_fold": [
+              0.5,
+              0.6,
+              0.4,
+              0.35555555555555557,
+              0.5111111111111111
+            ]
+          }
+        ],
+        "pooled_confusion_matrix": [
+          [
+            1619,
+            236,
+            240
+          ],
+          [
+            239,
+            498,
+            133
+          ],
+          [
+            174,
+            63,
+            213
+          ]
+        ],
+        "dice": {
+          "mean": 0.5437146278237803,
+          "std": 0.03400820933376792,
+          "per_fold": [
+            0.5950097860376009,
+            0.5410141497328683,
+            0.5319403631750529,
+            0.49118843507612175,
+            0.5594204050972572
+          ]
+        },
+        "iou": {
+          "mean": 0.46010078654679987,
+          "std": 0.02806124670315736,
+          "per_fold": [
+            0.4975316278437976,
+            0.45117675455017525,
+            0.4543681751039138,
+            0.41581789208566045,
+            0.4816094831504522
+          ]
+        },
+        "hd95_px": {
+          "mean": 33.62792877605568,
+          "std": 5.409567934691753,
+          "per_fold": [
+            42.36270458798639,
+            28.254041271642414,
+            32.40650106003406,
+            36.880328703282295,
+            28.236068257333255
+          ]
+        },
+        "assd_px": {
+          "mean": 16.853487784434172,
+          "std": 3.6820477971052177,
+          "per_fold": [
+            23.046331921907466,
+            12.469715651768967,
+            16.169634939602805,
+            18.426046755906597,
+            14.15570965298504
+          ]
+        },
+        "empty_predictions": {
+          "mean": 41.2,
+          "std": 17.359723500102184,
+          "per_fold": [
+            9,
+            56,
+            42,
+            57,
+            42
+          ]
+        },
+        "normal_fp_image_rate": {
+          "mean": 0.45107398568019097,
+          "std": 0.20379122629849808,
+          "per_fold": [
+            0.8400954653937948,
+            0.2529832935560859,
+            0.35083532219570407,
+            0.4439140811455847,
+            0.36754176610978523
+          ]
+        },
+        "normal_fp_area": {
+          "mean": 0.0372850240185573,
+          "std": 0.019754470685966134,
+          "per_fold": [
+            0.06944695483354439,
+            0.01814001350092543,
+            0.02579064889679022,
+            0.050963187146875456,
+            0.022084315714651012
+          ]
+        }
+      }
+    },
+    "DualMS-Net scratch": {
+      "folds": {
+        "fold_0": {
+          "classification": {
+            "n_images": 683,
+            "accuracy": 0.35724743777452417,
+            "precision_macro": 0.41978593272171255,
+            "recall_macro": 0.4079575831283509,
+            "f1_macro": 0.3325479572390924,
+            "specificity_macro": 0.7014603013540354,
+            "precision_per_class": [
+              0.75,
+              0.28,
+              0.22935779816513763
+            ],
+            "recall_per_class": [
+              0.22195704057279236,
+              0.7241379310344828,
+              0.2777777777777778
+            ],
+            "f1_per_class": [
+              0.34254143646408836,
+              0.40384615384615385,
+              0.25125628140703515
+            ],
+            "specificity_per_class": [
+              0.8825757575757576,
+              0.36345776031434185,
+              0.8583473861720068
+            ],
+            "confusion_matrix": [
+              [
+                93,
+                275,
+                51
+              ],
+              [
+                15,
+                126,
+                33
+              ],
+              [
+                16,
+                49,
+                25
+              ]
+            ],
+            "class_names": [
+              "Normal",
+              "Benign",
+              "Malignant"
+            ]
+          },
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.4744400630855781,
+            "dice_std_over_images": 0.3799129734647278,
+            "iou_mean": 0.3963585772059349,
+            "hd95_mean_px": 43.65223800977194,
+            "hd95_median_px": 26.040797186300153,
+            "assd_mean_px": 24.463353434564628,
+            "n_images_with_empty_prediction": 38,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 208,
+            "false_positive_image_rate": 0.4964200477326969,
+            "mean_fp_pixels": 1357.9331742243437,
+            "mean_fp_area_fraction": 0.027063400315376747
+          }
+        },
+        "fold_1": {
+          "classification": {
+            "n_images": 683,
+            "accuracy": 0.5387994143484627,
+            "precision_macro": 0.4796605386228028,
+            "recall_macro": 0.5105694699719883,
+            "f1_macro": 0.47972486236965084,
+            "specificity_macro": 0.7602939072105377,
+            "precision_per_class": [
+              0.7660256410256411,
+              0.41509433962264153,
+              0.2578616352201258
+            ],
+            "recall_per_class": [
+              0.5704057279236276,
+              0.5057471264367817,
+              0.45555555555555555
+            ],
+            "f1_per_class": [
+              0.6538987688098495,
+              0.45595854922279794,
+              0.3293172690763052
+            ],
+            "specificity_per_class": [
+              0.7234848484848485,
+              0.756385068762279,
+              0.8010118043844857
+            ],
+            "confusion_matrix": [
+              [
+                239,
+                103,
+                77
+              ],
+              [
+                45,
+                88,
+                41
+              ],
+              [
+                28,
+                21,
+                41
+              ]
+            ],
+            "class_names": [
+              "Normal",
+              "Benign",
+              "Malignant"
+            ]
+          },
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.45208480063744017,
+            "dice_std_over_images": 0.38166758915927185,
+            "iou_mean": 0.37581039886292517,
+            "hd95_mean_px": 45.48694165913168,
+            "hd95_median_px": 30.64533262581508,
+            "assd_mean_px": 24.351251174049892,
+            "n_images_with_empty_prediction": 42,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 210,
+            "false_positive_image_rate": 0.5011933174224343,
+            "mean_fp_pixels": 2151.1551312649167,
+            "mean_fp_area_fraction": 0.04287219250767133
+          }
+        },
+        "fold_2": {
+          "classification": {
+            "n_images": 683,
+            "accuracy": 0.4582723279648609,
+            "precision_macro": 0.4442712020033663,
+            "recall_macro": 0.4527687097845933,
+            "f1_macro": 0.4111740322712803,
+            "specificity_macro": 0.7313188814566214,
+            "precision_per_class": [
+              0.7566371681415929,
+              0.32865168539325845,
+              0.24752475247524752
+            ],
+            "recall_per_class": [
+              0.4081145584725537,
+              0.6724137931034483,
+              0.2777777777777778
+            ],
+            "f1_per_class": [
+              0.5302325581395348,
+              0.44150943396226416,
+              0.2617801047120419
+            ],
+            "specificity_per_class": [
+              0.7916666666666666,
+              0.5304518664047151,
+              0.8718381112984823
+            ],
+            "confusion_matrix": [
+              [
+                171,
+                197,
+                51
+              ],
+              [
+                32,
+                117,
+                25
+              ],
+              [
+                23,
+                42,
+                25
+              ]
+            ],
+            "class_names": [
+              "Normal",
+              "Benign",
+              "Malignant"
+            ]
+          },
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.43185498868354266,
+            "dice_std_over_images": 0.38615585354457505,
+            "iou_mean": 0.3610315784713163,
+            "hd95_mean_px": 42.78092827175093,
+            "hd95_median_px": 29.068883707497267,
+            "assd_mean_px": 23.09049064674331,
+            "n_images_with_empty_prediction": 51,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 203,
+            "false_positive_image_rate": 0.48448687350835323,
+            "mean_fp_pixels": 1253.9379474940333,
+            "mean_fp_area_fraction": 0.024990791364278408
+          }
+        },
+        "fold_3": {
+          "classification": {
+            "n_images": 683,
+            "accuracy": 0.6076134699853587,
+            "precision_macro": 0.5079766107019776,
+            "recall_macro": 0.5148715088226239,
+            "f1_macro": 0.5091556209552113,
+            "specificity_macro": 0.7689125841986492,
+            "precision_per_class": [
+              0.7435897435897436,
+              0.4716981132075472,
+              0.30864197530864196
+            ],
+            "recall_per_class": [
+              0.6921241050119332,
+              0.5747126436781609,
+              0.2777777777777778
+            ],
+            "f1_per_class": [
+              0.7169344870210137,
+              0.5181347150259067,
+              0.2923976608187135
+            ],
+            "specificity_per_class": [
+              0.6212121212121212,
+              0.7799607072691552,
+              0.9055649241146712
+            ],
+            "confusion_matrix": [
+              [
+                290,
+                90,
+                39
+              ],
+              [
+                57,
+                100,
+                17
+              ],
+              [
+                43,
+                22,
+                25
+              ]
+            ],
+            "class_names": [
+              "Normal",
+              "Benign",
+              "Malignant"
+            ]
+          },
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.4522879611625567,
+            "dice_std_over_images": 0.37355115834212715,
+            "iou_mean": 0.3727869189077107,
+            "hd95_mean_px": 42.55600544709131,
+            "hd95_median_px": 27.05263884629317,
+            "assd_mean_px": 23.26558055065789,
+            "n_images_with_empty_prediction": 42,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 216,
+            "false_positive_image_rate": 0.5155131264916468,
+            "mean_fp_pixels": 1485.2768496420047,
+            "mean_fp_area_fraction": 0.02960134027507184
+          }
+        },
+        "fold_4": {
+          "classification": {
+            "n_images": 683,
+            "accuracy": 0.6178623718887262,
+            "precision_macro": 0.5287542184831612,
+            "recall_macro": 0.5414439293214703,
+            "f1_macro": 0.5298685039983567,
+            "specificity_macro": 0.7820693274713161,
+            "precision_per_class": [
+              0.7647058823529411,
+              0.5379746835443038,
+              0.2835820895522388
+            ],
+            "recall_per_class": [
+              0.7136038186157518,
+              0.4885057471264368,
+              0.4222222222222222
+            ],
+            "f1_per_class": [
+              0.7382716049382716,
+              0.5120481927710843,
+              0.3392857142857143
+            ],
+            "specificity_per_class": [
+              0.6515151515151515,
+              0.8565815324165029,
+              0.8381112984822934
+            ],
+            "confusion_matrix": [
+              [
+                299,
+                58,
+                62
+              ],
+              [
+                55,
+                85,
+                34
+              ],
+              [
+                37,
+                15,
+                38
+              ]
+            ],
+            "class_names": [
+              "Normal",
+              "Benign",
+              "Malignant"
+            ]
+          },
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.4517948543967673,
+            "dice_std_over_images": 0.3555793952641086,
+            "iou_mean": 0.3644824472932917,
+            "hd95_mean_px": 46.600210267388675,
+            "hd95_median_px": 38.0,
+            "assd_mean_px": 23.87591238679994,
+            "n_images_with_empty_prediction": 39,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 289,
+            "false_positive_image_rate": 0.6897374701670644,
+            "mean_fp_pixels": 3397.4057279236276,
+            "mean_fp_area_fraction": 0.0677097761464371
+          }
+        }
+      },
+      "summary": {
+        "accuracy": {
+          "mean": 0.5159590043923865,
+          "std": 0.09779942301745875,
+          "per_fold": [
+            0.35724743777452417,
+            0.5387994143484627,
+            0.4582723279648609,
+            0.6076134699853587,
+            0.6178623718887262
+          ]
+        },
+        "f1_macro": {
+          "mean": 0.45249419536671825,
+          "std": 0.07215714230839758,
+          "per_fold": [
+            0.3325479572390924,
+            0.47972486236965084,
+            0.4111740322712803,
+            0.5091556209552113,
+            0.5298685039983567
+          ]
+        },
+        "precision_macro": {
+          "mean": 0.4760897005066041,
+          "std": 0.03996400503988196,
+          "per_fold": [
+            0.41978593272171255,
+            0.4796605386228028,
+            0.4442712020033663,
+            0.5079766107019776,
+            0.5287542184831612
+          ]
+        },
+        "recall_macro": {
+          "mean": 0.48552224020580537,
+          "std": 0.048383981612611385,
+          "per_fold": [
+            0.4079575831283509,
+            0.5105694699719883,
+            0.4527687097845933,
+            0.5148715088226239,
+            0.5414439293214703
+          ]
+        },
+        "specificity_macro": {
+          "mean": 0.748811000338232,
+          "std": 0.02894860986260675,
+          "per_fold": [
+            0.7014603013540354,
+            0.7602939072105377,
+            0.7313188814566214,
+            0.7689125841986492,
+            0.7820693274713161
+          ]
+        },
+        "recall_per_class": [
+          {
+            "mean": 0.5212410501193319,
+            "std": 0.1849270884317368,
+            "per_fold": [
+              0.22195704057279236,
+              0.5704057279236276,
+              0.4081145584725537,
+              0.6921241050119332,
+              0.7136038186157518
+            ]
+          },
+          {
+            "mean": 0.5931034482758621,
+            "std": 0.09205454275942952,
+            "per_fold": [
+              0.7241379310344828,
+              0.5057471264367817,
+              0.6724137931034483,
+              0.5747126436781609,
+              0.4885057471264368
+            ]
+          },
+          {
+            "mean": 0.3422222222222222,
+            "std": 0.07962876829852851,
+            "per_fold": [
+              0.2777777777777778,
+              0.45555555555555555,
+              0.2777777777777778,
+              0.2777777777777778,
+              0.4222222222222222
+            ]
+          }
+        ],
+        "pooled_confusion_matrix": [
+          [
+            1092,
+            723,
+            280
+          ],
+          [
+            204,
+            516,
+            150
+          ],
+          [
+            147,
+            149,
+            154
+          ]
+        ],
+        "dice": {
+          "mean": 0.452492533593177,
+          "std": 0.013478109385374923,
+          "per_fold": [
+            0.4744400630855781,
+            0.45208480063744017,
+            0.43185498868354266,
+            0.4522879611625567,
+            0.4517948543967673
+          ]
+        },
+        "iou": {
+          "mean": 0.37409398414823575,
+          "std": 0.012356170003873393,
+          "per_fold": [
+            0.3963585772059349,
+            0.37581039886292517,
+            0.3610315784713163,
+            0.3727869189077107,
+            0.3644824472932917
+          ]
+        },
+        "hd95_px": {
+          "mean": 44.21526473102691,
+          "std": 1.5768696179118837,
+          "per_fold": [
+            43.65223800977194,
+            45.48694165913168,
+            42.78092827175093,
+            42.55600544709131,
+            46.600210267388675
+          ]
+        },
+        "assd_px": {
+          "mean": 23.80931763856313,
+          "std": 0.5546624026850245,
+          "per_fold": [
+            24.463353434564628,
+            24.351251174049892,
+            23.09049064674331,
+            23.26558055065789,
+            23.87591238679994
+          ]
+        },
+        "empty_predictions": {
+          "mean": 42.4,
+          "std": 4.586937976471886,
+          "per_fold": [
+            38,
+            42,
+            51,
+            42,
+            39
+          ]
+        },
+        "normal_fp_image_rate": {
+          "mean": 0.5374701670644392,
+          "std": 0.07677993844489756,
+          "per_fold": [
+            0.4964200477326969,
+            0.5011933174224343,
+            0.48448687350835323,
+            0.5155131264916468,
+            0.6897374701670644
+          ]
+        },
+        "normal_fp_area": {
+          "mean": 0.038447500121767085,
+          "std": 0.01590467845555432,
+          "per_fold": [
+            0.027063400315376747,
+            0.04287219250767133,
+            0.024990791364278408,
+            0.02960134027507184,
+            0.0677097761464371
+          ]
+        }
+      }
+    },
+    "unet": {
+      "folds": {
+        "fold_0": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.5196219104875363,
+            "dice_std_over_images": 0.3998700268007415,
+            "iou_mean": 0.4491515787883381,
+            "hd95_mean_px": 28.65710135783224,
+            "hd95_median_px": 12.43961846576802,
+            "assd_mean_px": 14.982697630062935,
+            "n_images_with_empty_prediction": 64,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 151,
+            "false_positive_image_rate": 0.360381861575179,
+            "mean_fp_pixels": 1106.7684964200478,
+            "mean_fp_area_fraction": 0.022057726730310263
+          }
+        },
+        "fold_1": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.4698094748314368,
+            "dice_std_over_images": 0.39758633633079676,
+            "iou_mean": 0.40004400017667496,
+            "hd95_mean_px": 32.56847253493088,
+            "hd95_median_px": 16.0156097709407,
+            "assd_mean_px": 15.797979296092326,
+            "n_images_with_empty_prediction": 68,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 153,
+            "false_positive_image_rate": 0.36515513126491644,
+            "mean_fp_pixels": 791.0787589498807,
+            "mean_fp_area_fraction": 0.01576607858238761
+          }
+        },
+        "fold_2": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.5970843859470649,
+            "dice_std_over_images": 0.3416911536054611,
+            "iou_mean": 0.5025544397809364,
+            "hd95_mean_px": 36.99418667298294,
+            "hd95_median_px": 18.653525589349492,
+            "assd_mean_px": 21.34489679523387,
+            "n_images_with_empty_prediction": 12,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 346,
+            "false_positive_image_rate": 0.8257756563245824,
+            "mean_fp_pixels": 2169.5560859188545,
+            "mean_fp_area_fraction": 0.04323892071745166
+          }
+        },
+        "fold_3": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.4814453906433615,
+            "dice_std_over_images": 0.40280454481038774,
+            "iou_mean": 0.41528639551827895,
+            "hd95_mean_px": 29.426452190308495,
+            "hd95_median_px": 12.0,
+            "assd_mean_px": 14.001130692529506,
+            "n_images_with_empty_prediction": 65,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 79,
+            "false_positive_image_rate": 0.18854415274463007,
+            "mean_fp_pixels": 316.14797136038186,
+            "mean_fp_area_fraction": 0.006300780679216794
+          }
+        },
+        "fold_4": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.4709385425980599,
+            "dice_std_over_images": 0.39088228644874057,
+            "iou_mean": 0.39858762057771363,
+            "hd95_mean_px": 32.051792476335514,
+            "hd95_median_px": 15.606059551226053,
+            "assd_mean_px": 16.1975484598677,
+            "n_images_with_empty_prediction": 72,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 141,
+            "false_positive_image_rate": 0.33651551312649164,
+            "mean_fp_pixels": 866.1957040572793,
+            "mean_fp_area_fraction": 0.017263147800886464
+          }
+        }
+      },
+      "summary": {
+        "dice": {
+          "mean": 0.5077799409014918,
+          "std": 0.04818312901504404,
+          "per_fold": [
+            0.5196219104875363,
+            0.4698094748314368,
+            0.5970843859470649,
+            0.4814453906433615,
+            0.4709385425980599
+          ]
+        },
+        "iou": {
+          "mean": 0.4331248069683884,
+          "std": 0.03919871751037846,
+          "per_fold": [
+            0.4491515787883381,
+            0.40004400017667496,
+            0.5025544397809364,
+            0.41528639551827895,
+            0.39858762057771363
+          ]
+        },
+        "hd95_px": {
+          "mean": 31.939601046478014,
+          "std": 2.9341991582310283,
+          "per_fold": [
+            28.65710135783224,
+            32.56847253493088,
+            36.99418667298294,
+            29.426452190308495,
+            32.051792476335514
+          ]
+        },
+        "assd_px": {
+          "mean": 16.464850574757268,
+          "std": 2.5533394543801284,
+          "per_fold": [
+            14.982697630062935,
+            15.797979296092326,
+            21.34489679523387,
+            14.001130692529506,
+            16.1975484598677
+          ]
+        },
+        "empty_predictions": {
+          "mean": 56.2,
+          "std": 22.274649267721365,
+          "per_fold": [
+            64,
+            68,
+            12,
+            65,
+            72
+          ]
+        },
+        "normal_fp_image_rate": {
+          "mean": 0.41527446300715987,
+          "std": 0.215242180159622,
+          "per_fold": [
+            0.360381861575179,
+            0.36515513126491644,
+            0.8257756563245824,
+            0.18854415274463007,
+            0.33651551312649164
+          ]
+        }
+      }
+    },
+    "attunet": {
+      "folds": {
+        "fold_0": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.5456991557615489,
+            "dice_std_over_images": 0.3833695378449924,
+            "iou_mean": 0.46769903897691184,
+            "hd95_mean_px": 35.77471333742204,
+            "hd95_median_px": 16.353581263329538,
+            "assd_mean_px": 19.873615522327697,
+            "n_images_with_empty_prediction": 41,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 237,
+            "false_positive_image_rate": 0.5656324582338902,
+            "mean_fp_pixels": 2099.7732696897374,
+            "mean_fp_area_fraction": 0.04184815987104866
+          }
+        },
+        "fold_1": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.5104336338057514,
+            "dice_std_over_images": 0.4048374611395128,
+            "iou_mean": 0.4429978586252214,
+            "hd95_mean_px": 29.196477779515174,
+            "hd95_median_px": 13.923853713319415,
+            "assd_mean_px": 14.225733938237772,
+            "n_images_with_empty_prediction": 58,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 139,
+            "false_positive_image_rate": 0.3317422434367542,
+            "mean_fp_pixels": 626.3579952267303,
+            "mean_fp_area_fraction": 0.012483218973747016
+          }
+        },
+        "fold_2": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.5896480843359385,
+            "dice_std_over_images": 0.3763933657883974,
+            "iou_mean": 0.5108631543742937,
+            "hd95_mean_px": 27.707200471409788,
+            "hd95_median_px": 10.621561999530153,
+            "assd_mean_px": 14.279593008632292,
+            "n_images_with_empty_prediction": 40,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 214,
+            "false_positive_image_rate": 0.5107398568019093,
+            "mean_fp_pixels": 1167.4821002386634,
+            "mean_fp_area_fraction": 0.023267739561516728
+          }
+        },
+        "fold_3": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.45786725185420984,
+            "dice_std_over_images": 0.41947407403316034,
+            "iou_mean": 0.4016144727292861,
+            "hd95_mean_px": 29.621415581957574,
+            "hd95_median_px": 10.0,
+            "assd_mean_px": 15.095600047956777,
+            "n_images_with_empty_prediction": 83,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 69,
+            "false_positive_image_rate": 0.16467780429594273,
+            "mean_fp_pixels": 323.5489260143198,
+            "mean_fp_area_fraction": 0.006448280572670596
+          }
+        },
+        "fold_4": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.5221452011548701,
+            "dice_std_over_images": 0.3905227112321203,
+            "iou_mean": 0.4473756439465042,
+            "hd95_mean_px": 27.548749318674982,
+            "hd95_median_px": 15.0,
+            "assd_mean_px": 13.775493219867741,
+            "n_images_with_empty_prediction": 55,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 133,
+            "false_positive_image_rate": 0.31742243436754175,
+            "mean_fp_pixels": 576.5441527446301,
+            "mean_fp_area_fraction": 0.011490436717646485
+          }
+        }
+      },
+      "summary": {
+        "dice": {
+          "mean": 0.5251586653824638,
+          "std": 0.04320842223036318,
+          "per_fold": [
+            0.5456991557615489,
+            0.5104336338057514,
+            0.5896480843359385,
+            0.45786725185420984,
+            0.5221452011548701
+          ]
+        },
+        "iou": {
+          "mean": 0.4541100337304435,
+          "std": 0.03558143935413898,
+          "per_fold": [
+            0.46769903897691184,
+            0.4429978586252214,
+            0.5108631543742937,
+            0.4016144727292861,
+            0.4473756439465042
+          ]
+        },
+        "hd95_px": {
+          "mean": 29.969711297795914,
+          "std": 3.013212929860458,
+          "per_fold": [
+            35.77471333742204,
+            29.196477779515174,
+            27.707200471409788,
+            29.621415581957574,
+            27.548749318674982
+          ]
+        },
+        "assd_px": {
+          "mean": 15.450007147404454,
+          "std": 2.252404337025902,
+          "per_fold": [
+            19.873615522327697,
+            14.225733938237772,
+            14.279593008632292,
+            15.095600047956777,
+            13.775493219867741
+          ]
+        },
+        "empty_predictions": {
+          "mean": 55.4,
+          "std": 15.576905982896603,
+          "per_fold": [
+            41,
+            58,
+            40,
+            83,
+            55
+          ]
+        },
+        "normal_fp_image_rate": {
+          "mean": 0.3780429594272076,
+          "std": 0.14432018598889165,
+          "per_fold": [
+            0.5656324582338902,
+            0.3317422434367542,
+            0.5107398568019093,
+            0.16467780429594273,
+            0.31742243436754175
+          ]
+        }
+      }
+    },
+    "r2unet": {
+      "folds": {
+        "fold_0": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.39209426224198757,
+            "dice_std_over_images": 0.391045498573709,
+            "iou_mean": 0.32787540093650624,
+            "hd95_mean_px": 60.368875159212784,
+            "hd95_median_px": 33.938437020030285,
+            "assd_mean_px": 41.14907644705976,
+            "n_images_with_empty_prediction": 42,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 267,
+            "false_positive_image_rate": 0.6372315035799523,
+            "mean_fp_pixels": 795.3341288782816,
+            "mean_fp_area_fraction": 0.015850887453728507
+          }
+        },
+        "fold_1": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.43691922852306897,
+            "dice_std_over_images": 0.4071691805398537,
+            "iou_mean": 0.3751350952250151,
+            "hd95_mean_px": 37.81222481366953,
+            "hd95_median_px": 14.483887362366424,
+            "assd_mean_px": 20.849632423770885,
+            "n_images_with_empty_prediction": 82,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 214,
+            "false_positive_image_rate": 0.5107398568019093,
+            "mean_fp_pixels": 1155.6038186157518,
+            "mean_fp_area_fraction": 0.02303100722687643
+          }
+        },
+        "fold_2": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.5361824619910579,
+            "dice_std_over_images": 0.38464245224605054,
+            "iou_mean": 0.45962681849328285,
+            "hd95_mean_px": 41.14069556505778,
+            "hd95_median_px": 16.985281374238568,
+            "assd_mean_px": 24.501923268289083,
+            "n_images_with_empty_prediction": 30,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 290,
+            "false_positive_image_rate": 0.6921241050119332,
+            "mean_fp_pixels": 1616.692124105012,
+            "mean_fp_area_fraction": 0.032220426580536754
+          }
+        },
+        "fold_3": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.38886493018981716,
+            "dice_std_over_images": 0.3735778419834801,
+            "iou_mean": 0.3191586250883054,
+            "hd95_mean_px": 65.70197321442242,
+            "hd95_median_px": 68.27254169411627,
+            "assd_mean_px": 35.02434207977653,
+            "n_images_with_empty_prediction": 19,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 383,
+            "false_positive_image_rate": 0.9140811455847255,
+            "mean_fp_pixels": 4163.272076372315,
+            "mean_fp_area_fraction": 0.08297337524657833
+          }
+        },
+        "fold_4": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.3627846940005684,
+            "dice_std_over_images": 0.4194526083429284,
+            "iou_mean": 0.3190770043584992,
+            "hd95_mean_px": 32.560698774168245,
+            "hd95_median_px": 15.303025326740155,
+            "assd_mean_px": 19.368786052264355,
+            "n_images_with_empty_prediction": 116,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 102,
+            "false_positive_image_rate": 0.24343675417661098,
+            "mean_fp_pixels": 774.527446300716,
+            "mean_fp_area_fraction": 0.015436213454653937
+          }
+        }
+      },
+      "summary": {
+        "dice": {
+          "mean": 0.4233691153893,
+          "std": 0.06123656438452416,
+          "per_fold": [
+            0.39209426224198757,
+            0.43691922852306897,
+            0.5361824619910579,
+            0.38886493018981716,
+            0.3627846940005684
+          ]
+        },
+        "iou": {
+          "mean": 0.3601745888203217,
+          "std": 0.053905697298569484,
+          "per_fold": [
+            0.32787540093650624,
+            0.3751350952250151,
+            0.45962681849328285,
+            0.3191586250883054,
+            0.3190770043584992
+          ]
+        },
+        "hd95_px": {
+          "mean": 47.51689350530616,
+          "std": 13.07206802218105,
+          "per_fold": [
+            60.368875159212784,
+            37.81222481366953,
+            41.14069556505778,
+            65.70197321442242,
+            32.560698774168245
+          ]
+        },
+        "assd_px": {
+          "mean": 28.17875205423212,
+          "std": 8.484597610819176,
+          "per_fold": [
+            41.14907644705976,
+            20.849632423770885,
+            24.501923268289083,
+            35.02434207977653,
+            19.368786052264355
+          ]
+        },
+        "empty_predictions": {
+          "mean": 57.8,
+          "std": 36.0577314871582,
+          "per_fold": [
+            42,
+            82,
+            30,
+            19,
+            116
+          ]
+        },
+        "normal_fp_image_rate": {
+          "mean": 0.5995226730310262,
+          "std": 0.22073675898026815,
+          "per_fold": [
+            0.6372315035799523,
+            0.5107398568019093,
+            0.6921241050119332,
+            0.9140811455847255,
+            0.24343675417661098
+          ]
+        }
+      }
+    },
+    "r2attunet": {
+      "folds": {
+        "fold_0": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.3608399493031866,
+            "dice_std_over_images": 0.4130331451512698,
+            "iou_mean": 0.31413079115538384,
+            "hd95_mean_px": 59.3455084257533,
+            "hd95_median_px": 23.007605103254935,
+            "assd_mean_px": 41.661931254479555,
+            "n_images_with_empty_prediction": 79,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 220,
+            "false_positive_image_rate": 0.5250596658711217,
+            "mean_fp_pixels": 382.1431980906921,
+            "mean_fp_area_fraction": 0.007616055446641664
+          }
+        },
+        "fold_1": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.48767623114255154,
+            "dice_std_over_images": 0.310059410314876,
+            "iou_mean": 0.3787870467120544,
+            "hd95_mean_px": 57.82715563277473,
+            "hd95_median_px": 48.33218389437829,
+            "assd_mean_px": 31.116701337878293,
+            "n_images_with_empty_prediction": 5,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 410,
+            "false_positive_image_rate": 0.9785202863961814,
+            "mean_fp_pixels": 5749.217183770883,
+            "mean_fp_area_fraction": 0.11458101849033168
+          }
+        },
+        "fold_2": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.48073701891301357,
+            "dice_std_over_images": 0.41100248178365945,
+            "iou_mean": 0.41776469410913153,
+            "hd95_mean_px": 37.52653612895703,
+            "hd95_median_px": 13.128842042487136,
+            "assd_mean_px": 22.60845008554198,
+            "n_images_with_empty_prediction": 56,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 241,
+            "false_positive_image_rate": 0.5751789976133651,
+            "mean_fp_pixels": 937.9618138424821,
+            "mean_fp_area_fraction": 0.01869343538429692
+          }
+        },
+        "fold_3": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.42605965505618043,
+            "dice_std_over_images": 0.32706140604794187,
+            "iou_mean": 0.32857114076513955,
+            "hd95_mean_px": 61.47101307900369,
+            "hd95_median_px": 53.96055232811657,
+            "assd_mean_px": 34.17288515115889,
+            "n_images_with_empty_prediction": 0,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 412,
+            "false_positive_image_rate": 0.9832935560859188,
+            "mean_fp_pixels": 5522.646778042959,
+            "mean_fp_area_fraction": 0.11006550498331791
+          }
+        },
+        "fold_4": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.43423636440570246,
+            "dice_std_over_images": 0.41671526337695547,
+            "iou_mean": 0.37790691679078325,
+            "hd95_mean_px": 46.02669266354967,
+            "hd95_median_px": 18.50071116916511,
+            "assd_mean_px": 28.685343326191916,
+            "n_images_with_empty_prediction": 73,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 149,
+            "false_positive_image_rate": 0.3556085918854415,
+            "mean_fp_pixels": 1414.4892601431982,
+            "mean_fp_area_fraction": 0.028190554451195754
+          }
+        }
+      },
+      "summary": {
+        "dice": {
+          "mean": 0.4379098437641269,
+          "std": 0.04561699310380734,
+          "per_fold": [
+            0.3608399493031866,
+            0.48767623114255154,
+            0.48073701891301357,
+            0.42605965505618043,
+            0.43423636440570246
+          ]
+        },
+        "iou": {
+          "mean": 0.3634321179064985,
+          "std": 0.03753193580099388,
+          "per_fold": [
+            0.31413079115538384,
+            0.3787870467120544,
+            0.41776469410913153,
+            0.32857114076513955,
+            0.37790691679078325
+          ]
+        },
+        "hd95_px": {
+          "mean": 52.43938118600768,
+          "std": 9.18486367207527,
+          "per_fold": [
+            59.3455084257533,
+            57.82715563277473,
+            37.52653612895703,
+            61.47101307900369,
+            46.02669266354967
+          ]
+        },
+        "assd_px": {
+          "mean": 31.649062231050124,
+          "std": 6.283739874398383,
+          "per_fold": [
+            41.661931254479555,
+            31.116701337878293,
+            22.60845008554198,
+            34.17288515115889,
+            28.685343326191916
+          ]
+        },
+        "empty_predictions": {
+          "mean": 42.6,
+          "std": 33.63688451685144,
+          "per_fold": [
+            79,
+            5,
+            56,
+            0,
+            73
+          ]
+        },
+        "normal_fp_image_rate": {
+          "mean": 0.6835322195704057,
+          "std": 0.25348084543715965,
+          "per_fold": [
+            0.5250596658711217,
+            0.9785202863961814,
+            0.5751789976133651,
+            0.9832935560859188,
+            0.3556085918854415
+          ]
+        }
+      }
+    },
+    "deeplabv3plus": {
+      "folds": {
+        "fold_0": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.5034128450278184,
+            "dice_std_over_images": 0.40849550303329657,
+            "iou_mean": 0.43821245738780146,
+            "hd95_mean_px": 24.65422140430784,
+            "hd95_median_px": 9.493033988749895,
+            "assd_mean_px": 12.389190059272916,
+            "n_images_with_empty_prediction": 78,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 76,
+            "false_positive_image_rate": 0.18138424821002386,
+            "mean_fp_pixels": 521.0214797136039,
+            "mean_fp_area_fraction": 0.010383878342506455
+          }
+        },
+        "fold_1": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.529374363290304,
+            "dice_std_over_images": 0.4042937497220703,
+            "iou_mean": 0.46092552170117,
+            "hd95_mean_px": 20.631961161799975,
+            "hd95_median_px": 10.0,
+            "assd_mean_px": 9.117580039441172,
+            "n_images_with_empty_prediction": 77,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 97,
+            "false_positive_image_rate": 0.2315035799522673,
+            "mean_fp_pixels": 938.073985680191,
+            "mean_fp_area_fraction": 0.018695670951853295
+          }
+        },
+        "fold_2": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.5327064336526879,
+            "dice_std_over_images": 0.3882674180794838,
+            "iou_mean": 0.4565662828339491,
+            "hd95_mean_px": 29.642683229108382,
+            "hd95_median_px": 14.17326999555608,
+            "assd_mean_px": 14.302730456841736,
+            "n_images_with_empty_prediction": 55,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 158,
+            "false_positive_image_rate": 0.37708830548926014,
+            "mean_fp_pixels": 1509.9665871121717,
+            "mean_fp_area_fraction": 0.03009340296381082
+          }
+        },
+        "fold_3": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.4434311244471416,
+            "dice_std_over_images": 0.4245307614946969,
+            "iou_mean": 0.3909040473245118,
+            "hd95_mean_px": 25.814800478280965,
+            "hd95_median_px": 10.645321324490958,
+            "assd_mean_px": 12.524433199206069,
+            "n_images_with_empty_prediction": 96,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 98,
+            "false_positive_image_rate": 0.23389021479713604,
+            "mean_fp_pixels": 862.0668257756563,
+            "mean_fp_area_fraction": 0.017180859888704884
+          }
+        },
+        "fold_4": {
+          "segmentation_lesion_images": {
+            "n_images": 264,
+            "dice_mean": 0.4655590184081099,
+            "dice_std_over_images": 0.42164660785988095,
+            "iou_mean": 0.4090371057378465,
+            "hd95_mean_px": 24.34663297752952,
+            "hd95_median_px": 10.0,
+            "assd_mean_px": 12.138532664133857,
+            "n_images_with_empty_prediction": 92,
+            "note": "Distances in pixels at 224x224 (BUSI has no physical spacing)."
+          },
+          "segmentation_normal_images": {
+            "n_images": 419,
+            "n_with_any_false_positive": 89,
+            "false_positive_image_rate": 0.21241050119331742,
+            "mean_fp_pixels": 669.3866348448687,
+            "mean_fp_area_fraction": 0.013340773175320246
+          }
+        }
+      },
+      "summary": {
+        "dice": {
+          "mean": 0.49489675696521235,
+          "std": 0.035214244217757915,
+          "per_fold": [
+            0.5034128450278184,
+            0.529374363290304,
+            0.5327064336526879,
+            0.4434311244471416,
+            0.4655590184081099
+          ]
+        },
+        "iou": {
+          "mean": 0.43112908299705577,
+          "std": 0.027170432612781164,
+          "per_fold": [
+            0.43821245738780146,
+            0.46092552170117,
+            0.4565662828339491,
+            0.3909040473245118,
+            0.4090371057378465
+          ]
+        },
+        "hd95_px": {
+          "mean": 25.018059850205336,
+          "std": 2.892852958227173,
+          "per_fold": [
+            24.65422140430784,
+            20.631961161799975,
+            29.642683229108382,
+            25.814800478280965,
+            24.34663297752952
+          ]
+        },
+        "assd_px": {
+          "mean": 12.094493283779151,
+          "std": 1.6740345196080075,
+          "per_fold": [
+            12.389190059272916,
+            9.117580039441172,
+            14.302730456841736,
+            12.524433199206069,
+            12.138532664133857
+          ]
+        },
+        "empty_predictions": {
+          "mean": 79.6,
+          "std": 14.402777509911065,
+          "per_fold": [
+            78,
+            77,
+            55,
+            96,
+            92
+          ]
+        },
+        "normal_fp_image_rate": {
+          "mean": 0.24725536992840097,
+          "std": 0.06758181259641927,
+          "per_fold": [
+            0.18138424821002386,
+            0.2315035799522673,
+            0.37708830548926014,
+            0.23389021479713604,
+            0.21241050119331742
+          ]
+        }
+      }
+    }
+  }
+}
