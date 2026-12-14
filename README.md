@@ -1,4 +1,4 @@
-# DualMS-Net: Multi-Task Segmentation and Classification of Breast Ultrasound Images
+# A Multi-Task Deep Learning Architecture for Segmentation and Classification of Breast Cancer Ultrasound Images
 
 Supplementary code and results for the manuscript
 *"A Multi-Task Deep Learning Architecture for Segmentation and Classification of Breast Cancer Ultrasound Images"* (Buket Toptaş).
